@@ -23,9 +23,10 @@
 
 ### 3. Evidències Fase 1 (Etiqueta, filtres i resposta automàtica)
 
-[AQUÍ ARRASTRA LA CAPTURA 1: Filtres i etiqueta verda Institut]
+/home/smx1b/Imatges/Captures de pantalla/Captura de pantalla de 2026-11-16 09-01-40.png
 
-[AQUÍ ARRASTRA LA CAPTURA 2: Resposta automàtica de vacances activada]
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-13 13-23-43" src="https://github.com/user-attachments/assets/f4cfbd85-e287-44e0-8ec1-320c6b754c3f" />
+
 
 ---
 
@@ -37,16 +38,19 @@
 | **IMAP (Entrada)** | `imap.gmail.com` | `993` | SSL/TLS |
 | **SMTP (Sortida)** | `smtp.gmail.com` | `465` / `587` | SSL/TLS / STARTTLS |
 
-[AQUÍ ARRASTRA LA CAPTURA 3: Configuració de Reenvío y correo POP/IMAP]
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-13 13-26-08" src="https://github.com/user-attachments/assets/677fd9d7-ee45-4cb4-bdda-039fb0020f54" />
+
 
 ### 2. Prova entre dos comptes i capçaleres (SPF, DKIM i DMARC)
 * **SPF (`PASS`):** Verifica que el servidor des del qual s'ha enviat el correu té permís del domini remitent per enviar missatges en nom seu.
 * **DKIM (`PASS`):** Confirma mitjançant una signatura criptogràfica que el missatge no ha estat alterat durant el trànsit.
 * **DMARC (`FAIL`):** Indica la política que ha de seguir el servidor receptor si fallen SPF o DKIM. En el nostre cas surt `FAIL` perquè el domini del centre educatiu no té publicada o alineada la política DMARC als seus registres DNS, tot i que SPF i DKIM han validat correctament.
 
-[AQUÍ ARRASTRA LA CAPTURA 4: Correu de prova enviat i respost entre comptes]
 
-[AQUÍ ARRASTRA LA CAPTURA 5: Vista Mensaje original amb SPF, DKIM i DMARC]
+/home/smx1b/Imatges/Captures de pantalla/Captura de pantalla de 2026-11-27 14-10-03.png
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-13 13-30-23(1)" src="https://github.com/user-attachments/assets/de6df2c3-f88e-458d-8a2e-9bf9882c5a5b" />
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-13 13-33-35" src="https://github.com/user-attachments/assets/b3c78775-3105-4965-8578-bd207c590039" />
+
 
 ### 3. Llista de proves del correu
 | # | Prova realitzada | Resultat esperat | Resultat obtingut | Estat |
@@ -67,8 +71,8 @@
 ## Fase 3: El viatge (Santorini — 7 dies)
 
 ### 1. Enllaços del viatge
-* **Enllaç a la ruta de Google Maps:** [Veure ruta a Santorini](ENGANCHA_AQUI_EL_TEU_ENLLAC_DE_MAPS)
-* **Enllaç al full de càlcul del pressupost:** [Veure pressupost a Google Sheets](ENGANCHA_AQUI_EL_TEU_ENLLAC_DE_SHEETS)
+* **Enllaç a la ruta de Google Maps:** [Veure ruta a Santorini](https://maps.app.goo.gl/zsH5pYwGjqv3edQw5)
+* **Enllaç al full de càlcul del pressupost:** [Veure pressupost a Google Sheets](https://docs.google.com/spreadsheets/d/1tXF8zdrZNRFDOd7xzgOVym9Tg3q1l46DLHMZQ4oZcjQ/edit?usp=sharing)
 
 ### 2. Explicació de la funció `IF`
 La fórmula utilitzada al pressupost és `=IF(B16<=1500; "Dins del pressupost"; "T'has passat")` i consta de tres parts separades per punt i coma:
@@ -78,11 +82,12 @@ La fórmula utilitzada al pressupost és `=IF(B16<=1500; "Dins del pressupost"; 
 
 ### 3. Evidències Fase 3 (Maps, Sheets i Calendar)
 
-[AQUÍ ARRASTRA LA CAPTURA 6: Ruta circular de 8 parades a Google Maps]
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 13-08-34" src="https://github.com/user-attachments/assets/9a6fe1e1-c8a7-496f-88c3-23f43e0296a2" />
 
-[AQUÍ ARRASTRA LA CAPTURA 7: Full de càlcul Pressupost viatge Santorini a Google Sheets]
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 13-52-00" src="https://github.com/user-attachments/assets/97b7ccad-f82f-4dc0-ae4a-c9f60b0b43ea" />
 
-[AQUÍ ARRASTRA LA CAPTURA 8: Calendari CALENDARI_SAMI_JANAN amb els 7 dies i tasques]
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 13-51-27" src="https://github.com/user-attachments/assets/de5a239b-c67a-4b17-b4d4-ab9043346596" />
+
 
 ---
 
@@ -90,7 +95,8 @@ La fórmula utilitzada al pressupost és `=IF(B16<=1500; "Dins del pressupost"; 
 
 ### 1. Seguretat del compte (Verificació en dues passes)
 
-[AQUÍ ARRASTRA LA CAPTURA 9: Verificació en dos passos activada a myaccount.google.com]
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 13-45-58" src="https://github.com/user-attachments/assets/61d48d1a-532e-40ec-af8e-0afb07be9f92" />
+
 
 ### 2. Llista de proves del calendari i el viatge
 | # | Prova realitzada | Resultat esperat | Resultat obtingut | Estat |
