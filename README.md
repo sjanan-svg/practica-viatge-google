@@ -23,7 +23,10 @@
 
 ### 3. Evidències Fase 1 (Etiqueta, filtres i resposta automàtica)
 
-/home/smx1b/Imatges/Captures de pantalla/Captura de pantalla de 2026-11-16 09-01-40.png
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 14-19-07" src="https://github.com/user-attachments/assets/d1963a77-6a8b-4870-9f37-e897f493353d" />
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-27 14-19-52" src="https://github.com/user-attachments/assets/6005da32-8acb-4567-a14b-7db3bf6e861f" />
+
 
 <img width="1920" height="1080" alt="Captura de pantalla de 2026-11-13 13-23-43" src="https://github.com/user-attachments/assets/f4cfbd85-e287-44e0-8ec1-320c6b754c3f" />
 
