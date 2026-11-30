@@ -50,7 +50,7 @@
 * **DMARC (`FAIL`):** Indica la política que ha de seguir el servidor receptor si fallen SPF o DKIM. En el nostre cas surt `FAIL` perquè el domini del centre educatiu no té publicada o alineada la política DMARC als seus registres DNS, tot i que SPF i DKIM han validat correctament.
 
 
-/home/smx1b/Imatges/Captures de pantalla/Captura de pantalla de 2026-11-27 14-10-03.png
+
 <img width="1920" height="1080" alt="Captura de pantalla de 2026-11-13 13-30-23(1)" src="https://github.com/user-attachments/assets/de6df2c3-f88e-458d-8a2e-9bf9882c5a5b" />
 <img width="1920" height="1080" alt="Captura de pantalla de 2026-11-13 13-33-35" src="https://github.com/user-attachments/assets/b3c78775-3105-4965-8578-bd207c590039" />
 
